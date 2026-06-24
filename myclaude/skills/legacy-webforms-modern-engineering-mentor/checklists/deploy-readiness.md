@@ -15,3 +15,9 @@ Before deploying a legacy app change:
 - Who will monitor after deployment?
 - What exact signal tells us it failed?
 - What exact signal tells us it succeeded?
+
+> If dev/QA cannot run the app (e.g. a vendor API blocks it), "tested in dev" is
+> not available. Substitute: pure logic tests green, fake-vendor interaction
+> tests green against production-captured fixtures, and new production logging
+> that confirms real behavior matches what was characterized. See
+> `workflows/vendor-blocked-under-test-workflow.md`.

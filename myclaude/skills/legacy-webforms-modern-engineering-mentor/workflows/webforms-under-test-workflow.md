@@ -12,6 +12,11 @@ Move from "we hope it works" to "we have evidence."
 - Can logs be seen?
 - Can a known scenario be exercised?
 
+> If the answer to "can the developer run it locally?" is **no** — for example a
+> vendor API dependency blocks dev/QA — do not start here. Go to
+> `vendor-blocked-under-test-workflow.md`, which treats the vendor as the first
+> seam and uses production evidence to characterize behavior you cannot run.
+
 ## Phase 2: Identify critical flows
 
 Pick flows by risk:

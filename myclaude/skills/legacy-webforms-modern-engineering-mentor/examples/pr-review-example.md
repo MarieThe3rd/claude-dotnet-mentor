@@ -24,3 +24,7 @@ This gives us faster feedback and makes rollback safer.
 
 Evidence needed:
 Please show the dev test scenario, test data used, expected result, actual result, and logs for the changed flow.
+
+If the app can't be run in dev/QA, show the equivalent instead: pure logic tests,
+fake-vendor interaction tests against production-captured fixtures, and the
+production logging that will confirm behavior after deploy.

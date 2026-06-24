@@ -29,3 +29,8 @@ Preferred seam:
 If not possible:
 
 - Wrap the painful dependency.
+
+Exception — if a dependency **prevents the app from running at all** (e.g. a
+vendor API that blocks dev/QA), wrap *that* dependency first, before extracting
+logic. You cannot get anything under test locally until a fake can stand in for
+it. See `workflows/vendor-blocked-under-test-workflow.md`.

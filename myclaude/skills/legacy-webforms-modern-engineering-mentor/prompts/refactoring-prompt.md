@@ -14,4 +14,9 @@ Help me:
 6. tell me what not to touch yet
 
 Prefer extract method, rename, decompose conditional, introduce wrapper, and extract pure decision logic before larger design changes.
+
+Constraint: I cannot run this app in dev/QA (a vendor API dependency blocks it).
+Do not assume I can execute the code to confirm behavior. The protection for any
+refactoring must be a pure logic test, a fake-vendor test, or production
+observation — not "run it and see."
 ```

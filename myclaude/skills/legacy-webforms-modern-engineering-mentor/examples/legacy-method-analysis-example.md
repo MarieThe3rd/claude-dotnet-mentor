@@ -20,6 +20,11 @@ This is not one problem. It is orchestration plus decisions plus side effects.
 
 The method cannot be safely executed in a test because line 20 calls an API.
 
+If that same API also blocks the app from running in dev/QA, this is exactly why
+the vendor wrapper below is the *first* seam, not a later one — nothing runs
+locally until a fake can replace it. See
+`workflows/vendor-blocked-under-test-workflow.md`.
+
 ### Current behavior to characterize
 
 - What validation errors appear?

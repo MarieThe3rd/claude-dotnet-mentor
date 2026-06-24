@@ -26,6 +26,14 @@ Use these instead of jumping directly to solutions.
 - Are we changing behavior or only structure?
 - Can we stop after this step and still deploy?
 
+## When you cannot run the app
+
+- How do you know what this currently does, if you can't execute it?
+- What in production would show you the real behavior — logs, captured vendor traffic, DB state?
+- What is the smallest thing you could deploy to make this behavior observable?
+- If you wrapped the vendor, could the rest run against a fake locally?
+- What would you have to capture from production to trust that fake?
+
 ## PR review
 
 - What evidence proves this works?
