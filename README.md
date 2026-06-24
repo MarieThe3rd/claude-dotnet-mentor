@@ -23,6 +23,11 @@ and captured vendor request/response pairs become the source of truth, and the
 vendor becomes the *first* seam. See
 `skills/legacy-webforms-modern-engineering-mentor/workflows/vendor-blocked-under-test-workflow.md`.
 
+This is the **starting** condition, not a permanent one. The first goal of that
+workflow is to *remove* it by faking the vendor — once a fake exists, the app runs
+in non-prod against it and the normal under-test workflow resumes. The pack treats
+"can't run it" as the problem to eliminate, not a fact to live with.
+
 ---
 
 ## Install

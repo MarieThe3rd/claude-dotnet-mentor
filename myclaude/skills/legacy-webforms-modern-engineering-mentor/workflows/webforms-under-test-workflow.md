@@ -16,6 +16,8 @@ Move from "we hope it works" to "we have evidence."
 > vendor API dependency blocks dev/QA — do not start here. Go to
 > `vendor-blocked-under-test-workflow.md`, which treats the vendor as the first
 > seam and uses production evidence to characterize behavior you cannot run.
+> That workflow's goal is to make this question answerable "yes": once a fake
+> vendor exists, non-prod runs are possible and you return to this workflow.
 
 ## Phase 2: Identify critical flows
 

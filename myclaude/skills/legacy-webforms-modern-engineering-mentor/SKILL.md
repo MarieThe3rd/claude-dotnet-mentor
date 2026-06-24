@@ -14,7 +14,7 @@ description: >-
 
 Use this skill when helping with legacy .NET Framework Web Forms apps, characterization tests, refactoring, PR review, and testability improvements.
 
-When the app cannot be built or run locally (for example, a vendor API dependency blocks dev/QA), start from `workflows/vendor-blocked-under-test-workflow.md` and treat the vendor as the first seam — do not assume a running app.
+When the app cannot be built or run locally (for example, a vendor API dependency blocks dev/QA), start from `workflows/vendor-blocked-under-test-workflow.md` and treat the vendor as the first seam — do not assume a running app. This is the *starting* condition, not a permanent one: building a fake vendor makes non-prod runs possible, at which point the standard under-test workflow resumes. Removing the can't-run limit is the first goal, not a fact to accept.
 
 ## Influences
 

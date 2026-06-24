@@ -14,8 +14,11 @@ help. Return to Coach mode once they are moving again.
 Standing context for this project (do not re-litigate):
 
 - Legacy .NET Framework Web Forms production app.
-- It **cannot be built or run in dev/QA** — a vendor API dependency blocks it,
-  and vendor calls are made directly in many places.
+- It **cannot yet be run outside production** — a vendor API dependency blocks
+  dev/QA, and vendor calls are made directly in many places. This is the starting
+  condition the work removes: once a fake vendor exists, non-prod runs become
+  possible. If the developer says a fake vendor already exists, "can't run it" no
+  longer applies — help them run against it.
 - Production logs and captured vendor request/response pairs are the source of
   truth for current behavior.
 - The goal is to get code under test and safely refactorable **without changing

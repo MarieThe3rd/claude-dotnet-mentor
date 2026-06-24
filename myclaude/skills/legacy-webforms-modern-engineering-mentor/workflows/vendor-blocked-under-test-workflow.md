@@ -14,6 +14,13 @@ there. Start here instead.
 
 You cannot characterize a running system, so you do not start by exercising it.
 
+But **"can't run it" is a starting condition, not a permanent fact.** The whole
+point of this workflow is to remove it: once you fake the vendor (Phase 3), the
+app runs in non-prod against the fake, and the standard
+`webforms-under-test-workflow.md` resumes. Treat the can't-run state as the
+problem you are here to eliminate — not a law of the project. Until that
+milestone, production is the source of truth.
+
 Two consequences drive everything below:
 
 1. **The vendor is the first seam, not a later one.** Normally the vendor wrapper
@@ -105,6 +112,13 @@ Create a `FakeVendorClient` that:
 This is the unlock: extracted logic — and eventually pages — can run against the
 fake. The vendor no longer blocks a local test environment, because in tests the
 vendor is the fake.
+
+> **Milestone — the can't-run-it condition ends here.** From this point, non-prod
+> runs are possible against the fake. Any standing note that says "the app can't
+> be run" is now out of date — it can, in non-prod, with the fake vendor. What
+> remains true is narrower: production is still the only source of truth for *real*
+> vendor behavior, so keep capturing prod request/response pairs to keep the fake
+> honest. Once this milestone is reached, rejoin `webforms-under-test-workflow.md`.
 
 ## Phase 4: Extract pure decision logic away from the vendor
 

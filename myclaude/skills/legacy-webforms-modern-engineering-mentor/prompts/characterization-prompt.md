@@ -18,7 +18,8 @@ Do not rewrite the whole method.
 Do not suggest modernization yet.
 Focus on getting behavior under test.
 
-Note: I cannot run this app locally (a vendor API dependency blocks dev/QA).
-Treat production logs and captured vendor request/response pairs as the source
-of truth for current behavior, and treat wrapping the vendor as the first seam.
+Note: I cannot run this app locally yet (a vendor API dependency blocks dev/QA) —
+until we fake the vendor, which is the first goal. Treat production logs and
+captured vendor request/response pairs as the source of truth for current
+behavior, and treat wrapping the vendor as the first seam.
 ```

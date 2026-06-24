@@ -34,8 +34,9 @@ Request:
 Why it matters:
 Evidence needed:
 
-Constraint: this app cannot be run in dev/QA (a vendor API dependency blocks it).
-Do not accept "tested in dev" as evidence. Acceptable evidence is pure logic
-tests, fake-vendor interaction tests against production-captured fixtures, and
-production logging that will confirm behavior after deploy.
+Constraint: this app cannot be run in dev/QA yet — a vendor API dependency blocks
+it, until a fake vendor restores non-prod runs. Until then, do not accept "tested
+in dev" as evidence. Acceptable evidence is pure logic tests, fake-vendor
+interaction tests against production-captured fixtures, and production logging
+that will confirm behavior after deploy.
 ```
