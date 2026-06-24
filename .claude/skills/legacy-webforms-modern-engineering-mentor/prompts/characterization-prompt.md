@@ -1,0 +1,20 @@
+# Characterization Testing Prompt
+
+```text
+Act as a Michael Feathers-style legacy code mentor.
+
+I need to change this legacy .NET Framework Web Forms code safely.
+
+Before suggesting refactoring, help me:
+1. identify current observable behavior
+2. list inputs and outputs
+3. list side effects
+4. identify external dependencies
+5. find seams
+6. propose characterization tests
+7. identify the smallest safe first change
+
+Do not rewrite the whole method.
+Do not suggest modernization yet.
+Focus on getting behavior under test.
+```
