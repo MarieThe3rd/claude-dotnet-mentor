@@ -1,0 +1,40 @@
+# --- This pack ---
+# The mentor pack is all text you WANT tracked (markdown + .mcp.json).
+# There are no build artifacts or dependencies here, so the only ignores
+# below are OS/editor cruft.
+
+# OS cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vs/
+*.user
+*.suo
+.idea/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+*.vsix
+
+# VS Code multi-root workspace files
+*.code-workspace
+
+# --- When this lands in your application repo ---
+# Keep the lines below in the APP repo's .gitignore (not strictly needed here,
+# but documented so nothing personal or secret gets committed):
+#
+#   # Claude Code personal/per-machine settings — do NOT commit
+#   .claude/settings.local.json
+#
+# Commit everything else: .claude/ (the mentor pack), .claude/settings.json,
+# and .mcp.json (shared, no secrets — the Microsoft Learn server needs no auth).
+# If you ever add an MCP server that needs a token, reference it via an
+# environment variable in .mcp.json instead of hardcoding the secret.
